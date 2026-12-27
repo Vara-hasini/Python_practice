@@ -1,0 +1,24 @@
+#second largest number
+l=[1,2,3,4,5,6]
+l.sort(reverse=True)
+print(l[1])
+
+#count even and odd
+arr = [*map(int, input().split())]
+even = 0
+odd = 0
+for i in arr:
+  if i % 2 == 0:
+    even = even + 1
+  else:
+    odd = odd + 1
+print(even)
+print(odd)
+
+#remove duplicates
+n=[9,5,4,2,3,2,1,4,6,1,9]
+new_list=[]
+for i in n:
+  if i not in new_list:
+    new_list.append(i)
+print(new_list)
