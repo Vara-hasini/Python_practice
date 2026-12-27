@@ -1,0 +1,12 @@
+#Write a function that checks even or odd, and call it with 3 different numbers
+def even_odd(a):
+  if(a%2==0):
+    print("Even")
+  else:
+    print("Odd")
+a=99
+even_odd(a)
+b=66
+even_odd(b)
+b=100097
+even_odd(b)
