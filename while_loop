@@ -1,0 +1,14 @@
+#program 1
+count=0
+while(count<10):
+  print(count)
+  count=count+1
+count=10
+print("count down 10 to 1")
+while(count>0):
+  print(count)
+  count=count-1
+#program 2
+while True:
+  n=input("Input:")
+  if(n!="exit"):
